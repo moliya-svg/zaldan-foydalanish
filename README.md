@@ -1,5 +1,3 @@
-# DTM Inventarizatsiya — onlayn guruh o‘yini
+# Kўчирилди
 
-Kahoot uslubidagi ikki guruhli o‘yin. Havola: https://is.gd/dtm_inventar
-
-Muallif: Ilhomov Bahodir
+Ўйин алоҳида репозиторийда: https://github.com/moliya-svg/dtm-inventar-online-oyin
